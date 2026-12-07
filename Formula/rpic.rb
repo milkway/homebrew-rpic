@@ -1,23 +1,23 @@
 class Rpic < Formula
   desc "pic graphics language rendered to SVG/PNG/PDF"
   homepage "https://github.com/milkway/rpic-lang"
-  version "0.19.1"
+  version "0.19.2"
   license "BSD-2-Clause"
 
   on_macos do
     on_arm do
       url "https://github.com/milkway/rpic-lang/releases/download/v#{version}/rpic-aarch64-apple-darwin.tar.gz"
-      sha256 "49924fb3148b1ecc5f5235f68d02620e50821abe6e2f225a291104b667cb30d4"
+      sha256 "a0e1115d43d87fd20d2fb5b5e0cbc7c41a5d9f695e9b456aee57397c16ad2967"
     end
     on_intel do
       url "https://github.com/milkway/rpic-lang/releases/download/v#{version}/rpic-x86_64-apple-darwin.tar.gz"
-      sha256 "8df2cd1380daa2137882aa38b1928ff0672eee76b4de8741492fbc066f89b11c"
+      sha256 "8ebe122f352a87e6005a91857fabfe58a7df140d964252607716f529b2dadc56"
     end
   end
 
   on_linux do
     url "https://github.com/milkway/rpic-lang/releases/download/v#{version}/rpic-x86_64-unknown-linux-musl.tar.gz"
-    sha256 "92f5d2a3f41f86af4691f20877fa56c7f1a4f0e94779ccd8a102a26242e21ab1"
+    sha256 "ed7cb9f027a7f65b9da518f90649f5f39a61af3412edb3485e542d52de85d3a2"
   end
 
   def install
